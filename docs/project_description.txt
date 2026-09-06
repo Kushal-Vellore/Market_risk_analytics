@@ -1,0 +1,21 @@
+Market Risk Analytics Engine
+
+Objective:
+Build a portfolio risk analytics system using market data.
+
+Features:
+- Historical Value at Risk (VaR)
+- Parametric VaR
+- Monte Carlo Simulation
+- Expected Shortfall
+- VaR Backtesting
+- Stress Testing
+- Interactive Risk Dashboard
+
+Tools:
+Python
+Pandas
+NumPy
+SciPy
+Plotly
+Streamlit
